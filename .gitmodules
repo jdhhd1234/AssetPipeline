@@ -1,0 +1,15 @@
+[submodule "repos/GameAssetTools"]
+	path = repos/GameAssetTools
+	url = https://github.com/Z1rkTi3/GameAssetTools.git
+[submodule "repos/blender-LPM-skill"]
+	path = repos/blender-LPM-skill
+	url = https://github.com/ozanzeng/blender-LPM-skill.git
+[submodule "repos/blender-game-skills"]
+	path = repos/blender-game-skills
+	url = https://github.com/majidmanzarpour/blender-game-skills.git
+[submodule "repos/blender-modeler"]
+	path = repos/blender-modeler
+	url = https://github.com/calebrisc/blender-modeler.git
+[submodule "repos/blender-skills"]
+	path = repos/blender-skills
+	url = https://github.com/EL4CTEO/blender-skills.git
